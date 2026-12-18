@@ -11,6 +11,9 @@ on:
 jobs:
   tests:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: td3/quadratic-solver
 
     steps:
       # Récupération du dépôt
